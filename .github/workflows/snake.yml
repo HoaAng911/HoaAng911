@@ -4,19 +4,23 @@ on:
   schedule: # Chạy hằng ngày vào 0h UTC
     - cron: "0 0 * * *"
   workflow_dispatch: # Cho phép chạy thủ công từ tab Actions
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
 
 jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout repo content
-        uses: actions/checkout@v3
-
       - name: Generate Snake
         uses: Platane/snk@v3
         with:
-          github_user_name: HoaAng911   # ⚡ Thay bằng username của bạn
-          outputs: dist/snake.svg
+          github_user_name: HoaAng911
+          outputs: |
+            dist/snake.svg
+            dist/snake-dark.svg?palette=github-dark
 
       - name: Push Snake
         uses: crazy-max/ghaction-github-pages@v3.1.0
