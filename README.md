@@ -3,7 +3,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=640&lines=4th-year+IT+Student+%F0%9F%8E%93;Backend+Developer+%7C+NestJS+%E2%80%A2+ASP.NET+Core;Shipping+with+Docker%2C+Jenkins+%26+GitHub+Actions;Building+NFT+tickets+on+Ethereum+%E2%9B%93%EF%B8%8F)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=640&lines=4th-year+IT+Student;Backend+Developer+%7C+NestJS+%E2%80%A2+ASP.NET+Core;Shipping+with+Docker%2C+Jenkins+%26+GitHub+Actions;Building+NFT+tickets+on+Ethereum)](https://git.io/typing-svg)
 
 <a href="https://github.com/HoaAng911?tab=followers"><img src="https://img.shields.io/github/followers/HoaAng911?label=Followers&style=for-the-badge&color=0EA5E9&labelColor=0F172A&logo=github"/></a>
 <a href="https://github.com/HoaAng911?tab=repositories"><img src="https://img.shields.io/badge/Repos-20%2B-22C55E?style=for-the-badge&labelColor=0F172A&logo=git&logoColor=white"/></a>
@@ -14,7 +14,7 @@
 
 ---
 
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" width="32"/> About me
+## About me
 
 <img align="right" width="300" src="https://i.pinimg.com/736x/86/a1/21/86a121da9e20aaa56fd43cac35a367b7.jpg">
 
@@ -23,20 +23,20 @@ const hoang = {
   role:      "4th-year IT Student",
   focus:     ["Backend", "System Design", "DevOps"],
   exploring: ["Blockchain (ERC-721)", "Message queues", "CI/CD"],
-  currently: "Wrapping up the graduation project 🎯",
+  currently: "Wrapping up the graduation project",
   motto:     "Make it work → make it right → make it fast",
 };
 ```
 
-- 🔭 Building **NFT ticketing on Ethereum** and **real-time systems** with Redis & Socket.IO
-- ⚙️ Automating everything with **Docker, Jenkins & GitHub Actions**
-- 🤝 Open to **internships & junior backend roles**
+- Building **NFT ticketing on Ethereum** and **real-time systems** with Redis & Socket.IO
+- Automating everything with **Docker, Jenkins & GitHub Actions**
+- Open to **internships & junior backend roles**
 
 <br clear="right"/>
 
 ---
 
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Hammer%20and%20Wrench.png" width="32"/> Tech Stack
+## Tech Stack
 
 <div align="center">
 
@@ -53,13 +53,13 @@ const hoang = {
 
 ---
 
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" width="32"/> Featured Projects
+## Featured Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🎟️ [Ticket Anti-Scalping](https://github.com/HoaAng911/ticket-anti-scalping)
+### [Ticket Anti-Scalping](https://github.com/HoaAng911/ticket-anti-scalping)
 NFT (ERC-721) event tickets on a private Ethereum network (geth Clique), with a marketplace that blocks scalping.
 
 ![Solidity](https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity)
@@ -70,7 +70,7 @@ NFT (ERC-721) event tickets on a private Ethereum network (geth Clique), with a 
 </td>
 <td width="50%" valign="top">
 
-### 👟 [Shoes Store](https://github.com/HoaAng911/E-commerce_F)
+### [Shoes Store](https://github.com/HoaAng911/E-commerce_F)
 E-commerce platform with JWT + Google OAuth, role-based guards, Cloudinary uploads, Docker and CI/CD pipelines.
 
 ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs)
@@ -83,7 +83,7 @@ E-commerce platform with JWT + Google OAuth, role-based guards, Cloudinary uploa
 <tr>
 <td width="50%" valign="top">
 
-### 🔨 [Online Auction System](https://github.com/HoaAng911/online-auction-system)
+### [Online Auction System](https://github.com/HoaAng911/online-auction-system)
 Team-built online auction platform: ASP.NET Core API with a React 19 + Radix UI frontend.
 
 ![.NET](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet)
@@ -93,7 +93,7 @@ Team-built online auction platform: ASP.NET Core API with a React 19 + Radix UI 
 </td>
 <td width="50%" valign="top">
 
-### 🔔 [Notification Dashboard](https://github.com/HoaAng911/notification-dashboard)
+### [Notification Dashboard](https://github.com/HoaAng911/notification-dashboard)
 Real-time notification dashboard: jobs queued with BullMQ on Redis, pushed live over WebSockets.
 
 ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs)
@@ -105,7 +105,7 @@ Real-time notification dashboard: jobs queued with BullMQ on Redis, pushed live 
 <tr>
 <td width="50%" valign="top">
 
-### 🚀 [CI/CD Demo](https://github.com/HoaAng911/devops-test-Hoang)
+### [CI/CD Demo](https://github.com/HoaAng911/devops-test-Hoang)
 Developer → GitHub → Jenkins → Build → Deploy → Telegram. A fully automated pipeline end to end.
 
 ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
@@ -115,7 +115,7 @@ Developer → GitHub → Jenkins → Build → Deploy → Telegram. A fully auto
 </td>
 <td width="50%" valign="top">
 
-### 🎓 [Education Management System](https://github.com/HoaAng911/Education_Management_System-EMS)
+### [Education Management System](https://github.com/HoaAng911/Education_Management_System-EMS)
 School management system with a NestJS + TypeORM API and a React frontend built on Radix UI and Zod forms.
 
 ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs)
@@ -128,7 +128,7 @@ School management system with a NestJS + TypeORM API and a React frontend built 
 
 ---
 
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" width="32"/> GitHub Analytics
+## GitHub Analytics
 
 <div align="center">
 
@@ -150,7 +150,7 @@ School management system with a NestJS + TypeORM API and a React frontend built 
 
 <br/><br/>
 
-**⭐ Thanks for visiting — let's build something together!**
+**Thanks for visiting — let's build something together!**
 
 <a href="mailto:hoangdtntaluoi@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 <a href="https://github.com/HoaAng911"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
